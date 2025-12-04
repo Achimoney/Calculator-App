@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Calculator app</title>
+
+  <style>
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: hsl(222, 26%, 31%);
+      font-family: Arial, sans-serif;
+    }
+
+    .calculator{
+      background: #1c1f29;
+      padding: 20px;
+      border-radius: 8px;
+      width: 320px;
+      max-width: 90vw;
+      box-sizing: border-box;
+    }
+
+    .display{
+      background: #000;
+      color: #fff;
+      font-size: 2.5rem;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: right;
+      margin-bottom: 20px;
+      user-select: none;
+    }
+
+    .buttons{
+      display: grid;
+      grid-gap: 15px;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .button{
+      background: #f3f3f3;
+      border-radius: 10px;
+      font-size: 1.3rem;
+      border: none;
+      padding: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .button.operation{
+      background: pink;
+    }
+
+    .button.del{
+      background: red;
+      color: white;
+    }
+
+    .button.reset{
+      background: #5b5f73;
+      color: white;
+      grid-column: span 2;
+    }
+
+    .button.equals{
+      background: #ec644b;
+      color: white;
+      grid-column: span 2;
+    }
+
+    .button:hover{
+      filter: brightness(0.9);
+    }
+
+    @media (max-width: 400px){
+      .calculator{
+        width: 100%;
+        padding: 10px;
+      }
+
+      .display{
+        font-size: 2rem;
+        padding: 10px;
+      }
+
+      .button{
+        padding: 15px;
+        font-size: 1.1rem;
+      }
+    }
+
+
+
+
+  </style>
+</head>
+  <body>
+    <div class="Calculator">
+
+      <div class="display" id="display">399, 981</div>
+
+      <div class="buttons">
+        <button class="button">7</button>
+        <button class="button">8</button>
+        <button class="button">9</button>
+        <button class="button del">DEL</button>
+        <button class="button">4</button>
+        <button class="button">5</button>
+        <button class="button">6</button>
+        <button class="button operation">+</button>
+        <button class="button">1</button>
+        <button class="button">2</button>
+        <button class="button">3</button>
+        <button class="button operation">-</button>
+        <button class="button">.</button>
+        <button class="button">0</button>
+        <button class="button operation">/</button>
+        <button class="button operation">x</button>
+        <button class="button reset">RESET</button>
+        <button class="button equals">=</button>
+      </div>
+    </div>
+</body>
+</html> 
